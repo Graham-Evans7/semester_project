@@ -4,9 +4,9 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** [Replace with your project title]
-- **Team members:** [Replace with names]
-- **Repository URL:** [Replace with the URL of your team's fork]
+- **Project title:** Analyzing Socioeconomic Factors’ Correlation to Diabetes in the U.S.  
+- **Team members:** Graham Evans, Andrew Kim, and Sid Luthra 
+- **Repository URL:** https://github.com/Graham-Evans7/semester_project
 
 ## Repository structure
 
@@ -25,20 +25,3 @@ Fork this repository once for your team and use the fork as the single record of
   changing the filename.
 - `data/` contains the data needed to reproduce the analysis or instructions
   for obtaining data that cannot be included in the repository.
-
-## Getting started
-
-1. Fork this repository and clone your team's fork.
-2. Replace the project-information placeholders above and in `notebook.ipynb`.
-3. Add your data or complete access instructions in `data/README.md`.
-4. Develop the complete analysis in `notebook.ipynb` using regular,
-   descriptive Git commits.
-5. Complete `final_report.docx` from the included template and keep it in the
-   repository.
-
-## Before submission
-
-- Restart the notebook kernel and run every cell from beginning to end.
-- Confirm that the report links to the repository, `notebook.ipynb`, and the
-  data or stable data-access instructions.
-- Confirm that all required project files are committed and pushed.

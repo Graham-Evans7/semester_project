@@ -1,14 +1,9 @@
 # Project data
 
-Place the data needed to reproduce the project analysis in this directory when
-file size, licensing, and privacy requirements allow it.
+https://data.census.gov/table  
 
-For any data that cannot be committed, document:
+Locate relevant tables (DP02, DP03, DP05), filter data to county level under More Tools, Geos, County, select all counties and download 5-year estimates from 2024  
 
-- the original provider and source URL;
-- the date and method of access;
-- the exact files or records used; and
-- the steps needed to recreate the analytic data.
+https://usdss.cdc.gov/diabetes/surveillance.html 
 
-Do not commit private, restricted, or confidential data.
-
+Select all counties for geography level of the data and download. 
